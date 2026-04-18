@@ -1,0 +1,3 @@
+maama
+maanaman 
+amama
